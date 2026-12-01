@@ -42,6 +42,39 @@ final class Manifest {
 	 */
 	public static function all(): array {
 		return array(
+			'core/get-site-info'                => array(
+				'name'           => 'core/get-site-info',
+				'class'          => Info\Get_Site_Info::class,
+				'category'       => 'site',
+				'tier'           => self::TIER_CORE,
+				'min_wp_version' => '6.9',
+				'core_since'     => '6.9',
+				'requires'       => array(),
+				'renamed_from'   => null,
+				'proposal'       => 'https://core.trac.wordpress.org/ticket/64146',
+			),
+			'core/get-user-info'                => array(
+				'name'           => 'core/get-user-info',
+				'class'          => Info\Get_User_Info::class,
+				'category'       => 'user',
+				'tier'           => self::TIER_CORE,
+				'min_wp_version' => '6.9',
+				'core_since'     => '6.9',
+				'requires'       => array(),
+				'renamed_from'   => null,
+				'proposal'       => 'https://core.trac.wordpress.org/ticket/64146',
+			),
+			'core/get-environment-info'         => array(
+				'name'           => 'core/get-environment-info',
+				'class'          => Info\Get_Environment_Info::class,
+				'category'       => 'site',
+				'tier'           => self::TIER_CORE,
+				'min_wp_version' => '6.9',
+				'core_since'     => '6.9',
+				'requires'       => array(),
+				'renamed_from'   => null,
+				'proposal'       => 'https://core.trac.wordpress.org/ticket/64146',
+			),
 			'core/content-query'                => array(
 				'name'           => 'core/content-query',
 				/*

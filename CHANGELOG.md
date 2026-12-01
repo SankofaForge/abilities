@@ -36,6 +36,8 @@ the initial snapshot of the prototype.
 
 ### Added
 
+- Backport the three info abilities introduced in WordPress 6.9. Sites that already register them keep their native implementation.
+
 - Repository scaffold and tooling: Composer contract for `wordpress/abilities`
   (type `library`, zero runtime dependencies, PSR-4 `WordPress\Abilities\` →
   `src/`), WPCS and PHPStan lint configs (`composer run lint:phpcs`,
